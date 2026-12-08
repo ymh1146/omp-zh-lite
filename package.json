@@ -1,0 +1,26 @@
+{
+  "name": "omp-zh-lite",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Runtime Simplified Chinese overlay for official Oh My Pi settings and slash-command descriptions.",
+  "license": "MIT",
+  "keywords": [
+    "oh-my-pi",
+    "omp",
+    "i18n",
+    "zh-CN",
+    "plugin"
+  ],
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "omp": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  }
+}
