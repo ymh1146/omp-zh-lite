@@ -5,6 +5,14 @@
   "type": "module",
   "description": "Runtime Simplified Chinese overlay for official Oh My Pi settings and slash-command descriptions.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ymh1146/omp-zh-lite.git"
+  },
+  "homepage": "https://github.com/ymh1146/omp-zh-lite",
+  "bugs": {
+    "url": "https://github.com/ymh1146/omp-zh-lite/issues"
+  },
   "keywords": [
     "oh-my-pi",
     "omp",

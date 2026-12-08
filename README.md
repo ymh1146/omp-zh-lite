@@ -17,10 +17,10 @@
 
 ## 安装
 
-GitHub（上传后把 `<owner>` 换成实际仓库所有者）：
+GitHub：
 
 ```sh
-omp plugin install github:<owner>/omp-zh-lite
+omp plugin install github:ymh1146/omp-zh-lite
 ```
 
 本地开发：
